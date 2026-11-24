@@ -289,9 +289,9 @@ M.S., Computer Science, <a href="https://www.dlut.edu.cn/">Dalian University of 
 ## 2024级本
 - 徐恒佳 (在审：IMC)
 - 任雪蕊 (在审：DASFAA)
+- 陈予暄 (在审：CoNEXT)
 <ul class="student-inline">
   <li>邹安</li>
-  <li>陈予暄</li>
   <li>占杰鑫</li>
 </ul>
 
