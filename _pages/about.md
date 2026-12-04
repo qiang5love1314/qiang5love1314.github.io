@@ -288,6 +288,7 @@ M.S., Computer Science, <a href="https://www.dlut.edu.cn/">Dalian University of 
   <li>崔耿畅</li>
   <li>孙思翰</li>
   <li>康民岳</li>
+  <li>周汉隆</li>
   <li>胡哲槐</li>
 </ul>
 
