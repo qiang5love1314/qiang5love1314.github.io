@@ -268,7 +268,7 @@ M.S., Computer Science, <a href="https://www.dlut.edu.cn/">Dalian University of 
 - 张明博 (录用：IEEE IoT Mag, IEEE MSN, IEEE ICC workshop, 专利 * 2。在审：IEEE TNSE, IEEE Com Mag)
 
 ## 2026级硕
-- 蔡昌昊（在审：SenSyS, WWW, CVPR, SECON）
+- 蔡昌昊（在审：SenSyS, WWW, CVPR, SECON, 专利 * 2）
 - 孙雨铎（在审：IEEE TIFS, IEEE TWC）
 - 窦一鸣（在审：IEEE S&P 2027）
 <ul class="student-inline">
