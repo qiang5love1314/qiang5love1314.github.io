@@ -256,7 +256,8 @@ M.S., Computer Science, <a href="https://www.dlut.edu.cn/">Dalian University of 
 - IEEE SmartIoT' 2019‑2022, IEEE CSCWD' 2020‑2021, IEEE IWQoS' 2020, IEEE iThings' 2023, DASFAA' 2025, GLOBECOM' 2025, AAAI' 2025.
 
 ## PC Member and Session Chair
-- IJCAI 2026, AAAI 2026, HPCC 2026, Embodied AI 2026, IEEE CSCWD 2020, IEEE SmartIoT 2019. 
+- IJCAI 2026, AAAI 2026, HPCC 2026, Embodied AI 2026, IEEE CSCWD 2020, IEEE SmartIoT 2019.
+- CCF普适计算、保密专委执行委员
 
 # 🏫 Supervising and Mentoring Activities
 - Data Structure, M310002B
