@@ -294,6 +294,7 @@ M.S., Computer Science, <a href="https://www.dlut.edu.cn/">Dalian University of 
   <li>周汉隆</li>
   <li>胡哲槐</li>
   <li>刘文博</li>
+  <li>王楷宜</li>
 </ul>
 
 ## 2024级本
